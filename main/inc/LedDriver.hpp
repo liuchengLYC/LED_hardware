@@ -1,3 +1,5 @@
+#pragma once
+
 #include "channelhandle.hpp"
 
 class LedDriver {
